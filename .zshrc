@@ -13,9 +13,8 @@ export VISUAL="$EDITOR"
 alias ll="ls -aFGhl"
 
 
-# goto — jump to git repos under ~/src (see ~/.goto.zsh)
-source "$HOME/.goto.zsh"
-export GOTO_EXTRA_PRUNE=.kris-ignore,.claude
+export GOTO_EXTRA_PRUNE=.kris-ignore,.claude,nitro-forks,fixtures
+source "$HOMEBREW_PREFIX/share/goto/goto.zsh"
 
 alias wmi='pwd | tr -d "\n" | pbcopy'
 
